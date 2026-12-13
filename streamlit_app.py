@@ -29,7 +29,7 @@ if promt is not None:
         )
 
     kanan, kiri = st.columns([2,1])
-    with kiri:
+    with kanan:
         st.session_state.simpan.append(
             {"role": "assistant", "content": jawaban}
         )
