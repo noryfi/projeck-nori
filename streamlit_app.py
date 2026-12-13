@@ -22,15 +22,17 @@ if promt is not None:
     else:
         jawaban = "What?"
 
-    
-    st.session_state.simpan.append(
-        {"role": "user", "content": promt}
-    )
+    kanan, kiri = st.columns([1,2])
+    with kanan:
+        st.session_state.simpan.append(
+            {"role": "user", "content": promt}
+        )
 
-    
-    st.session_state.simpan.append(
-        {"role": "assistant", "content": jawaban}
-    )
+    kanan, kiri = st.columns([2,1])
+    with kiri:
+        st.session_state.simpan.append(
+            {"role": "assistant", "content": jawaban}
+        )
 
 
 for isi in st.session_state.simpan:
