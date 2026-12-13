@@ -1,9 +1,9 @@
-# 📦 Streamlit App Starter Kit 
+# my first big projeck 
 ```
-⬆️ (Replace above with your app's name)
+psyfriend's ai
 ```
 
-Description of the app ...
+web Ai untuk tempat cerita, mood tracker, dan ada lagi jika projeck ini diteruskan
 
 ## Demo App
 
