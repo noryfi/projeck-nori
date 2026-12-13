@@ -2,7 +2,7 @@ import streamlit as st
 
 import streamlit as st
 
-st.info("projeck ini masih scripted, untuk mecoba ketik ", "Hallo, yes, hal ramdom.", "mungkin memakan beberapa waktu jadi tunggu ya😊")
+st.info("projeck ini masih scripted, untuk mecoba ketik Hallo, yes, hal ramdom. mungkin membuat ai memakan beberapa waktu, jadi tunggu ya😊")
 st.sidebar.title("psyfriend's AI")
 st.sidebar.write("teman ceritamu")
 
