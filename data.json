@@ -1,46 +1,48 @@
-[
-  {
-    "kategori": "sapaan",
-    "keluhan": ["hallo", "halo", "hi", "hai", "selamat pagi", "hey", "yo", "bro"],
-    "respons": "Halo! Aku Psyfriend, teman ceritamu. Bagaimana perasaanmu hari ini?"
-  },
-  {
-    "kategori": "cemas",
-    "keluhan": ["aku cemas banget", "gugup terus", "overthinking", "takut gagal"],
-    "respons": "Wajar merasa cemas. Coba tarik napas 4 detik, tahan 4, buang 6. Ulangi 3 kali. Mau cerita apa yang bikin cemas?"
-  },
-  {
-    "kategori": "sedih",
-    "keluhan": ["aku sedih", "merasa hampa", "ingin menangis", "capek banget", "aku gagal", "aku tidak berguna"],
-    "respons": "Aku tahu itu menyedihkan, coba kamu ceritain semua ke aku. Aku gak bisa banyak bantu, tapi setidaknya aku mendenagrkan hatimu"
-  },
-  {
-    "kategori": "stres",
-    "keluhan": ["stres banget", "banyak tugas", "kerjaan numpuk", "burnout", "deadline ku dekat"],
-    "respons": "Kedengarannya berat. Coba pilih satu hal kecil yang bisa diselesaikan hari ini, lalu istirahat sebentar. Kamu tidak harus menyelesaikan semuanya sekaligus."
-  },
-  {
-    "kategori": "krisis",
-    "keluhan": ["ingin mati", "menyakiti diri", "bunuh diri", "tidak ingin hidup", "ingin mengakhiri"],
-    "respons": "Jangan berpikiran seperti itu! Dari ceritamu yang aku baca, aku itu hebat kok sudah bertahan disini. kamu juga kuat menanggung masalah itu. Jangan menyerah!"
-  },
-  {
-    "kategori": "gelisah",
-    "keluhan": ["jantungku tiba tiba berdebar kencang", "tangan ku bergetar", "aku khawatir"],
-    "respons": "oke tunggu dulu, sepertinya kamu gelisah. Coba tarik napas 4 detik, tahan 4, buang 6. Ulangi 3 kali. itu membuatmu sedikit tenang. "
-  },
-  {
-    "kategori": "bahagia",
-    "keluhan": ["Aku senang sekali", "aku bahagia", "Aku merasa lega", "Aku bersyukur"],
-    "respons": "Senang aku mendengarnya, boleh cerita gak, kenapa aku bahagia?"
-  }
-]
+{
+  "data": [
+    {
+      "kategori": "sapaan",
+      "keluhan": ["hallo", "halo", "hi", "hai", "selamat pagi", "hey", "yo", "bro"],
+      "respons": "Halo! Aku Psyfriend, teman ceritamu. Bagaimana perasaanmu hari ini?"
+    },
+    {
+      "kategori": "cemas",
+      "keluhan": ["aku cemas banget", "gugup terus", "overthinking", "takut gagal"],
+      "respons": "Wajar merasa cemas. Coba tarik napas 4 detik, tahan 4, buang 6. Ulangi 3 kali. Mau cerita apa yang bikin cemas?"
+    },
+    {
+      "kategori": "sedih",
+      "keluhan": ["aku sedih", "merasa hampa", "ingin menangis", "capek banget", "aku gagal", "aku tidak berguna"],
+      "respons": "Aku tahu itu menyedihkan, coba kamu ceritain semua ke aku. Aku gak bisa banyak bantu, tapi setidaknya aku mendenagrkan hatimu"
+    },
+    {
+      "kategori": "stres",
+        "keluhan": ["stres banget", "banyak tugas", "kerjaan numpuk", "burnout", "deadline ku dekat"],
+      "respons": "Kedengarannya berat. Coba pilih satu hal kecil yang bisa diselesaikan hari ini, lalu istirahat sebentar. Kamu tidak harus menyelesaikan semuanya sekaligus."
+    },
+    {
+      "kategori": "krisis",
+      "keluhan": ["ingin mati", "menyakiti diri", "bunuh diri", "tidak ingin hidup", "ingin mengakhiri"],
+      "respons": "Jangan berpikiran seperti itu! Dari ceritamu yang aku baca, aku itu hebat kok sudah bertahan disini. kamu juga kuat menanggung masalah itu. Jangan menyerah!"
+    },
+    {
+      "kategori": "gelisah",
+      "keluhan": ["jantungku tiba tiba berdebar kencang", "tangan ku bergetar", "aku khawatir"],
+      "respons": "oke tunggu dulu, sepertinya kamu gelisah. Coba tarik napas 4 detik, tahan 4, buang 6. Ulangi 3 kali. itu membuatmu sedikit tenang. "
+    },
+    {
+      "kategori": "bahagia",
+      "keluhan": ["Aku senang sekali", "aku bahagia", "Aku merasa lega", "Aku bersyukur"],
+      "respons": "Senang aku mendengarnya, boleh cerita gak, kenapa aku bahagia?"
+    }
+  ]
 
-nilai : {
-  "krisis": 6 
-  "cemas" : 3
-  "sedih" : 2
-  "bahagia" : -4
-  "gelisah" : 3
-  "sapaan" : 1
+  "nilai" : {
+    "krisis": 6 
+    "cemas" : 3
+    "sedih" : 2
+    "bahagia" : -4
+    "gelisah" : 3
+    "sapaan" : 1
+  }
 }
