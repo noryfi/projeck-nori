@@ -4,8 +4,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 with open("data.json", "r", encoding="utf-8") as f:
-    raw = f.read()
-    print(repr(raw[:200]))
+    DATA = json.load(f)
     
 danger_key = [
     "ingin mati", "menyakiti diri", "bunuh diri", "tidak ingin hidup", "ingin mengakhiri"
