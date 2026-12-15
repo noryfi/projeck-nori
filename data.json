@@ -28,5 +28,18 @@
     "kategori": "gelisah",
     "keluhan": ["jantungku tiba tiba berdebar kencang", "tangan ku bergetar", "aku khawatir"],
     "respons": "oke tunggu dulu, sepertinya kamu gelisah. Coba tarik napas 4 detik, tahan 4, buang 6. Ulangi 3 kali. itu membuatmu sedikit tenang. "
-  }
+  },
+  {
+    "kategori": "bahagia",
+    "keluhan": ["Aku senang sekali", "aku bahagia", "Aku merasa lega", "Aku bersyukur"],
+    "respons": "Senang aku mendengarnya, boleh cerita gak, kenapa aku bahagia?"
 ]
+
+nilai : {
+  "krisis": 6 
+  "cemas" : 3
+  "sedih" : 2
+  "bahagia" : -4
+  "gelisah" : 3
+  "sapaan" : 1
+}
