@@ -16,14 +16,14 @@ def krisis_user(text: str) -> bool:
     return any(k in t for k in danger_key)
 
 def tanggapan() -> str:
-    for item in DATA:
+    for item in data:
         if item["kategori"] == "krisis":
             return item["respons"]
     return "Jangan berpikiran seperti itu! Dari ceritamu yang aku baca, aku itu hebat kok sudah bertahan disini. kamu juga kuat menanggung masalah itu. Jangan menyerah!"
 
 korpus = []
 pemilik = []
-for i, item in enumerate(DATA):
+for i, item in enumerate(data):
     for k in item["keluhan"]:
         korpus.append(k.lower())
         pemilik.append(i)
@@ -37,7 +37,7 @@ def thinkraja(query: str, threshold: float = 0.15):
     idx = sims.argmax()
     if sims[idx] < threshold:
         return None, sims[idx]
-    return DATA[pemilik[idx]]["respons"], sims[idx]
+    return data[pemilik[idx]]["respons"], sims[idx]
 
 def kalkulaotr(kategori: str) -> int:
     return nilai.get(kategori, nilai["tidak_cocok"])
