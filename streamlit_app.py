@@ -1,4 +1,13 @@
+import json
 import streamlit as st
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+with open("data.json", "r", encoding= "uft-8") as f:
+    data = json.load(f)
+
+danger_key = [
+    
 
 st.info("projeck ini masih scripted, untuk mecoba ketik Hallo, yes, hal ramdom. mungkin membuat ai memakan beberapa waktu, jadi tunggu ya😊")
 st.sidebar.title("psyfriend's AI")
