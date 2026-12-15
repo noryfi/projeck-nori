@@ -53,7 +53,7 @@ promt = st.chat_input("Katakan apapun!")
 
 if promt is not None:
 
-    if "hallo" in promt.lower():
+    if krisis(promt):
         jawaban = thinkraja()
 
     else:
