@@ -18,8 +18,28 @@ def tanggapan() -> str:
     for item in DATA:
         if item["kategori"] == "krisis":
             return item["respons"]
-    return ""
+    return "Jangan berpikiran seperti itu! Dari ceritamu yang aku baca, aku itu hebat kok sudah bertahan disini. kamu juga kuat menanggung masalah itu. Jangan menyerah!"
 
+korpus = []
+pemilik = []
+for i, item in enumerate(DATA):
+    for k in item["keluhan"]:
+        korpus.append(k.lower())
+        pemilik.append(i)
+
+vectorizer = TfidfVectorizer()
+X = vectorizer.fit_transform(korpus)
+
+def thinkraja(query: str, threshold: float = 0.15):
+    q = vectorizer.transform([query.lower()])
+    sims = cosine_similarity(q, X)[0]
+    idx = sims.argmax()
+    if sims[idx] < threshold:
+        return None, sims[idx]
+    return DATA[pemilik[idx]]["respons"], sims[idx]
+
+def kalkulaotr(kategori: str) -> int:
+    return nilai.get(kategori, nilai["tidak_cocok"])
 
 
 st.info("projeck ini masih scripted, untuk mecoba ketik Hallo, yes, hal ramdom. mungkin membuat ai memakan beberapa waktu, jadi tunggu ya😊")
@@ -34,13 +54,13 @@ promt = st.chat_input("Katakan apapun!")
 if promt is not None:
 
     if "hallo" in promt.lower():
-        jawaban = "Hallo, how can I help?"
-
-    elif "yes" in promt.lower():
-        jawaban = "What help do you need?"
+        jawaban = thinkraja()
 
     else:
-        jawaban = "What?"
+        jawaban, skor = cari_respons(promt)
+        if jawaban is None:
+            jawaban = ("Aku mendengarmu. Bisa ceritakan lebih lanjut? "
+                       "Kalau berat, pertimbangkan bicara dengan profesional.")
 
     st.session_state.simpan.append(
         {"role": "user", "content": promt}
