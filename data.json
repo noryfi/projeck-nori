@@ -23,5 +23,10 @@
     "kategori": "krisis",
     "keluhan": ["ingin mati", "menyakiti diri", "bunuh diri", "tidak ingin hidup", "ingin mengakhiri"],
     "respons": "Jangan berpikiran seperti itu! Dari ceritamu yang aku baca, aku itu hebat kok sudah bertahan disini. kamu juga kuat menanggung masalah itu. Jangan menyerah!"
+  },
+  {
+    "kategori": "gelisah",
+    "keluhan": ["jantungku tiba tiba berdebar kencang", "tangan ku bergetar", "aku khawatir"],
+    "respons": "oke tunggu dulu, sepertinya kamu gelisah. Coba tarik napas 4 detik, tahan 4, buang 6. Ulangi 3 kali. itu membuatmu sedikit tenang. "
   }
 ]
