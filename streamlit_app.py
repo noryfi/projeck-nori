@@ -7,7 +7,20 @@ with open("data.json", "r", encoding= "uft-8") as f:
     data = json.load(f)
 
 danger_key = [
-    
+    "ingin mati", "menyakiti diri", "bunuh diri", "tidak ingin hidup", "ingin mengakhiri"
+]
+
+def krisis_user(text: str) -> bool:
+    t = text.lower()
+    return any(k in t for k in danger_key)
+
+def tanggapan() -> str:
+    for item in DATA:
+        if item["kategori"] == "krisis":
+            return item["respons"]
+    return ""
+
+
 
 st.info("projeck ini masih scripted, untuk mecoba ketik Hallo, yes, hal ramdom. mungkin membuat ai memakan beberapa waktu, jadi tunggu ya😊")
 st.sidebar.title("psyfriend's AI")
