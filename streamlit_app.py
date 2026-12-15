@@ -3,7 +3,7 @@ import streamlit as st
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-with open("data.json", "r", encoding= "uft-8") as f:
+with open("data.json", "r") as f:
     data = json.load(f)
 
 danger_key = [
